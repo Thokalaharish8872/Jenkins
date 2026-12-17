@@ -16,8 +16,8 @@ pipeline{
                 echo "Compiling Code"
 
                 dir('src'){
-                    sh 'javac main.java'
-                    sh 'java main'
+                    sh 'javac Main.java'
+                    sh 'java Main'
                 }
             }
         }
