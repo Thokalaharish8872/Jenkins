@@ -1,5 +1,5 @@
 public class Main {
-    void main() {
+    public static void main() {
         System.out.println("Executing Java Application");
     }
 
