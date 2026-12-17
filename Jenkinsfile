@@ -5,10 +5,10 @@ pipeline{
         stage('Download Code'){
             steps{
                 echo "Downloading Source Code"
-
-                git branch : 'main',
-                    url: https://github.com/Thokalaharish8872/Jenkins
-            }
+//
+//                 git branch : 'main',
+//                     url: https://github.com/Thokalaharish8872/Jenkins
+//             }
         }
 
         stage('Compile Code'){
