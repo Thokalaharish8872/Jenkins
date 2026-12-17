@@ -15,6 +15,7 @@ pipeline{
             steps{
                 echo "Compiling Code"
 
+                cd src
                 sh 'javac main.java'
                 sh 'java main'
             }
