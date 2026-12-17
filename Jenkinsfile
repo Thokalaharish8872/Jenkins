@@ -5,12 +5,18 @@ pipeline{
         stage('Download Code'){
             steps{
                 echo "Downloading Source Code"
+
+                git branch : 'main',
+                    url: https://github.com/Thokalaharish8872/Jenkins
             }
         }
 
-        stage('Verify Code'){
+        stage('Compile Code'){
             steps{
-                echo "Verifying Code"
+                echo "Compiling Code"
+
+                sh 'javac main.java'
+                sh 'java main'
             }
         }
     }
